@@ -1,0 +1,64 @@
+{
+  "summary": "Student som tycker om att skriva ren och lättläst kod. Snabb på att snappa upp nya verktyg och tekniker, med ett starkt öga för detaljer. Söker alltid efter att lära mig mer och utvecklas samtidigt som jag bygger praktiska projekt.",
+  "skills": {
+    "technical": [
+      "C#",
+      ".NET 8",
+      "ASP.NET Core",
+      "REST APIs",
+      "EF Core",
+      "SQL Server",
+      "Azure",
+      "Docker",
+      "Minimal APIs",
+      "FastEndpoints"
+    ],
+    "professional": [
+      "Clean Code",
+      "Problem Solving",
+      "Agile Development",
+      "Team Collaboration",
+      "Debugging",
+      "Architecture"
+    ]
+  },
+  "experience": [
+    {
+      "id": 1,
+      "title": "Chief Operating Officer | NUED Ethical Advertising",
+      "period": "Jan 2024 – Jan 2025",
+      "tasks": [
+        "Ledde och koordinerade ett tvärfunktionellt team på 5+ medlemmar med tydliga arbetsflöden.",
+        "Planerade och genomförde marknadsföringskampanjer och översatte affärsmål till strukturerade uppgifter.",
+        "Förbättrade interna processer och dokumentation för ökad effektivitet."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Security Officer | Avarn",
+      "period": "Aug 2022 – Nuvarande",
+      "tasks": [
+        "Övervakade säkra miljöer med hög noggrannhet och riskidentifiering.",
+        "Upprätthöll noggrann dokumentation och incidentrapporter.",
+        "Samarbetade i team för att följa strikta rutiner."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "title": "Chas Academy | Fullstack Development",
+      "period": "2025 - 2027"
+    },
+    {
+      "id": 2,
+      "title": "LBS Creative | Graphical Design & Web",
+      "period": "2020 - 2022"
+    },
+    {
+      "id": 3,
+      "title": "Thorén Business School | Economics & Law",
+      "period": "2019 - 2020"
+    }
+  ]
+}
