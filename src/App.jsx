@@ -15,13 +15,11 @@ function App() {
   const [altBackground, setAltBackground] = useState(false);
   const [showModal, setShowModal] = useState(false);
 
-  // Påskägg 1: Klick på hemlig knapp i footer
   const handleSecretClick = () => {
     setAltBackground((prev) => !prev);
-    alert("🎨 Woah! Du hittade det hemliga påskägget! Bakgrunden ändrades!");
+    alert("Du hittade det hemliga påskägget! Bakgrunden ändrades!");
   };
 
-  // Påskägg 2: Skriv in "1337" på tangentbordet
   useEffect(() => {
     let typedKeys = "";
 

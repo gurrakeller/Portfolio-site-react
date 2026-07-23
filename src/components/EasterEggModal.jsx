@@ -8,11 +8,11 @@ function EasterEggModal({ show, onClose }) {
       <div className="modal-dialog">
         <div className="modal-content">
           <div className="modal-header">
-            <h5 className="modal-title">🎉 Du hittade påskägget!</h5>
+            <h5 className="modal-title">Du hittade påskägget!</h5>
             <button type="button" className="btn-close" onClick={onClose} aria-label="Stäng"></button>
           </div>
           <div className="modal-body">
-            <p>Du skrev in <strong>1337</strong> på tangentbordet! Du är en riktig React-hacker! 👾</p>
+            <p>Du skrev in <strong>1337</strong> på tangentbordet</p>
           </div>
           <div className="modal-footer">
             <button type="button" className="btn btn-secondary" onClick={onClose}>

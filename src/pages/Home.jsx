@@ -22,13 +22,13 @@ function Home() {
       <div className="row text-start mt-4">
         <div className="col-md-6 mb-3">
           <div className="card p-3 h-100">
-            <h3>🚀 Projekt</h3>
+            <h3>Projekt</h3>
             <p>Kolla in mitt utbud av projekt från GitHub och egna utmanande projekt.</p>
           </div>
         </div>
         <div className="col-md-6 mb-3">
           <div className="card p-3 h-100">
-            <h3>👨‍💻 Erfarenhet</h3>
+            <h3>Erfarenhet</h3>
             <p>Läs mitt CV laddat dynamiskt från JSON om min bakgrund inom utveckling och ledarskap.</p>
           </div>
         </div>

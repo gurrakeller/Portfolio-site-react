@@ -4,7 +4,7 @@ function Footer({ onSecretClick }) {
   return (
     <footer className="text-center py-4 text-muted mt-5">
       <p>
-        © 2025 Gustav Keller •{" "}
+        2025 Gustav Keller{" "}
         <a
           href="#"
           onClick={(e) => {
@@ -14,7 +14,7 @@ function Footer({ onSecretClick }) {
           className="text-muted text-decoration-none"
           title="Klicka inte här..."
         >
-          Hemlig knapp ✨
+          Hemlig knapp
         </a>
       </p>
     </footer>

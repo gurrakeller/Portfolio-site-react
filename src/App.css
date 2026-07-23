@@ -149,7 +149,6 @@ h2 {
     margin-bottom: 8px;
 }
 
-/* Påskägg: Ändra bakgrundsfärg */
 .app-container.alt-background {
     background-color: #2b2d42 !important;
     color: #edf2f4 !important;
@@ -166,7 +165,6 @@ h2 {
     color: #81b29a !important;
 }
 
-/* Enkel CSS Print för CV-utskrift */
 @media print {
     nav, .nav, footer, .btn {
         display: none !important;

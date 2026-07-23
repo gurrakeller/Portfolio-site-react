@@ -15,13 +15,11 @@ function Cv() {
         </div>
       </header>
 
-      {/* Sammanfattning */}
       <section>
         <h2>Professional Summary</h2>
         <p>{cvData.summary}</p>
       </section>
 
-      {/* Kompetenser */}
       <section>
         <h2>Expertise</h2>
         <div className="skills-container">
@@ -40,7 +38,6 @@ function Cv() {
         </div>
       </section>
 
-      {/* Arbetslivserfarenhet - Genereras dynamiskt från JSON */}
       <section>
         <h2>Professional Experience</h2>
         {cvData.experience.map((job) => (
@@ -58,7 +55,6 @@ function Cv() {
         ))}
       </section>
 
-      {/* Utbildning - Genereras dynamiskt från JSON */}
       <section>
         <h2>Education</h2>
         {cvData.education.map((edu) => (

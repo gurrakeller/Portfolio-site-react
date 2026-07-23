@@ -8,7 +8,6 @@ function Portfolio() {
   const [activeModal, setActiveModal] = useState(null);
 
   useEffect(() => {
-    // Hämtar publika projekt från GitHub API
     fetch("https://api.github.com/users/gurrakeller/repos")
       .then((res) => {
         if (!res.ok) {
@@ -34,11 +33,9 @@ function Portfolio() {
         <p className="lead">Här är mina utvalda projekt samt mina publika GitHub-projekt.</p>
       </header>
 
-      {/* Utvalda projekt */}
       <h2 className="h3 mb-4 text-primary">Utvalda Projekt</h2>
       <div className="row g-4 mb-5">
-        
-        {/* Projekt 1 */}
+
         <div className="col-md-6">
           <div className="card h-100 shadow-sm border-0 project-card">
             <img
@@ -63,7 +60,6 @@ function Portfolio() {
           </div>
         </div>
 
-        {/* Projekt 2 */}
         <div className="col-md-6">
           <div className="card h-100 shadow-sm border-0 project-card">
             <img
@@ -92,10 +88,8 @@ function Portfolio() {
 
       <hr className="my-5" />
 
-      {/* GitHub Projekt Sektion */}
       <h2 className="h3 mb-4 text-primary">GitHub Projekt (Hämtade via API)</h2>
 
-      {/* Laddningsindikator */}
       {loading && (
         <div className="alert alert-info text-center p-4 shadow-sm" role="alert">
           <div className="spinner-border text-primary me-2" role="status">
@@ -105,14 +99,12 @@ function Portfolio() {
         </div>
       )}
 
-      {/* Felmeddelande vid misslyckad hämtning */}
       {error && !loading && (
         <div className="alert alert-warning text-center p-3" role="alert">
           {error}
         </div>
       )}
 
-      {/* GitHub Projektlista */}
       {!loading && !error && (
         <div className="row g-4">
           {githubRepos.length === 0 ? (
@@ -147,7 +139,6 @@ function Portfolio() {
         </div>
       )}
 
-      {/* Modal 1 */}
       {activeModal === "project1" && (
         <div className="modal fade show d-block" style={{ backgroundColor: "rgba(0,0,0,0.5)" }} tabindex="-1">
           <div className="modal-dialog modal-lg">
@@ -178,7 +169,6 @@ function Portfolio() {
         </div>
       )}
 
-      {/* Modal 2 */}
       {activeModal === "project2" && (
         <div className="modal fade show d-block" style={{ backgroundColor: "rgba(0,0,0,0.5)" }} tabindex="-1">
           <div className="modal-dialog modal-lg">
